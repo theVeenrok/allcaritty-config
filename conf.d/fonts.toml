@@ -1,0 +1,30 @@
+[font]
+# Font size in points
+size = 12.0
+
+# Pixel offset for the font
+offset.x = 0
+offset.y = 0
+
+# Glyph offset adjustments
+glyph_offset.x = 0
+glyph_offset.y = 0
+
+# Primary (normal) font
+[font.normal]
+family = "JetBrains Mono"
+style  = "Regular"
+
+# Bold font (falls back to normal if unspecified)
+[font.bold]
+style  = "Bold"
+
+# Italic font (falls back to normal if unspecified)
+[font.italic]
+style  = "Italic"
+
+# Bold Italic font (falls back to normal if unspecified)
+[font.bold_italic]
+style  = "Bold Italic"
+
+
